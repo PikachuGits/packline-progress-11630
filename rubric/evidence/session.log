@@ -1,0 +1,50 @@
+通过 10001 个压缩率、12 个错误输入、34 个旧回调和两轮边界时刻。全部结束后 0 个定时器。
+wide-start 初始进度 期望 32 实际 32 是
+wide-edit 确认 80 期望 60 实际 60 是
+wide-select 查看上传权重 期望 60 实际 60 是
+wide-reset 连续两次重置 期望 32 实际 32 是
+wide-empty 拒绝输入 "" 期望 32 实际 32 是
+wide-negative 拒绝输入 "-1" 期望 32 实际 32 是
+wide-precision 拒绝输入 "1.001" 期望 32 实际 32 是
+wide-overflow 拒绝输入 "101" 期望 32 实际 32 是
+wide-zero 压缩尚未开始 期望 20 实际 20 是
+wide-decimal 保留 12.35 输入精度 期望 26.175 实际 26.175 是
+wide-scan 重放到 540 ms 期望 6 实际 6 是
+wide-scanLast 校验末次回执前 1 ms 期望 18 实际 18 是
+wide-zip 校验完成 期望 20 实际 20 是
+wide-pause 暂停 20 秒 期望 20 实际 20 是
+wide-resume 恢复后 154 ms 期望 20 实际 20 是
+wide-next 恢复后 155 ms 期望 22 实际 22 是
+wide-step 单步后暂停 期望 24 实际 24 是
+wide-fail 距离回执 1 ms 时中断 期望 24 实际 24 是
+wide-retry 重试一个完整间隔 期望 26 实际 26 是
+wide-forward 快速改值 24→12.35→80 期望 60 实际 60 是
+wide-reverse 快速改值 80→12.35→24 期望 32 实际 32 是
+wide-upload 仅压缩满值 期望 70 实际 70 是
+wide-almost 重放 12299 ms 期望 98.5 实际 98.5 是
+wide-done 满值封箱，等候 25 秒 期望 100 实际 100 是
+phone-start 初始进度 期望 32 实际 32 是
+phone-edit 确认 80 期望 60 实际 60 是
+phone-select 查看上传权重 期望 60 实际 60 是
+phone-reset 连续两次重置 期望 32 实际 32 是
+phone-empty 拒绝输入 "" 期望 32 实际 32 是
+phone-negative 拒绝输入 "-1" 期望 32 实际 32 是
+phone-precision 拒绝输入 "1.001" 期望 32 实际 32 是
+phone-overflow 拒绝输入 "101" 期望 32 实际 32 是
+phone-zero 压缩尚未开始 期望 20 实际 20 是
+phone-decimal 保留 12.35 输入精度 期望 26.175 实际 26.175 是
+phone-scan 重放到 540 ms 期望 6 实际 6 是
+phone-scanLast 校验末次回执前 1 ms 期望 18 实际 18 是
+phone-zip 校验完成 期望 20 实际 20 是
+phone-pause 暂停 20 秒 期望 20 实际 20 是
+phone-resume 恢复后 154 ms 期望 20 实际 20 是
+phone-next 恢复后 155 ms 期望 22 实际 22 是
+phone-step 单步后暂停 期望 24 实际 24 是
+phone-fail 距离回执 1 ms 时中断 期望 24 实际 24 是
+phone-retry 重试一个完整间隔 期望 26 实际 26 是
+phone-forward 快速改值 24→12.35→80 期望 60 实际 60 是
+phone-reverse 快速改值 80→12.35→24 期望 32 实际 32 是
+phone-upload 仅压缩满值 期望 70 实际 70 是
+phone-almost 重放 12299 ms 期望 98.5 实际 98.5 是
+phone-done 满值封箱，等候 25 秒 期望 100 实际 100 是
+session 48 条记录通过，异常 0

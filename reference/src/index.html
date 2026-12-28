@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>多段装箱机 · 岸桥仓储</title>
+<link rel="stylesheet" href="./style.css">
+<main>
+<header><strong><svg viewBox="0 0 38 35"><path d="M2 9L19 0L36 9L19 18ZM2 13L17 21V35L2 27ZM21 21L36 13V27L21 35Z"/></svg>岸桥仓储</strong><b>PACKING LINE <em>03</em></b></header>
+<section class="summary"><div><h1>多段装箱机</h1><div id="status" role="status">正在接入</div></div>
+<div id="meter" role="progressbar" aria-label="总进度（%）" aria-valuemin="0" aria-valuemax="100"><span>总进度</span> <strong id="percent">—</strong></div></section>
+<div id="scene" aria-label="传送线上纸箱位置表示总进度"></div>
+<section id="stations" aria-label="查看工序明细"></section>
+<div class="info"><span id="readout" aria-live="polite"></span><button id="fail">模拟中断</button></div>
+<section class="controls"><nav>
+<button id="play"><svg viewBox="0 0 20 20"><path/></svg><span>启动</span></button>
+<button id="step"><svg viewBox="0 0 20 20"><path d="M4 4L13 10L4 16ZM16 4V16"/></svg>单步</button>
+<button id="replay"><svg viewBox="0 0 20 20"><path d="M3 9A7 7 0 1 1 5 15M3 4V9H8"/></svg>重放</button>
+</nav>
+<form novalidate><label for="x">压缩完成率 (%)</label><input id="x" inputmode="decimal" autocomplete="off" aria-describedby="error"><button id="apply">确认</button><button id="reset" type="button">重置</button></form></section>
+<p id="error" role="alert"></p>
+</main><script type="module" src="main.mjs"></script>
+</html>

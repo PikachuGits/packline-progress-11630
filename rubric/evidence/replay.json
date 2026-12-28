@@ -1,0 +1,306 @@
+{
+  "engine": "160.0.8195.19",
+  "screens": [
+    [
+      "wide",
+      1280,
+      900
+    ],
+    [
+      "phone",
+      390,
+      844
+    ]
+  ],
+  "notes": [
+    {
+      "id": "wide-build1",
+      "operation": "独立重建 x=24",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "24",
+        "step": 1
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "24",
+        "error": "",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          474,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-build1.png",
+      "log": "replay.json"
+    },
+    {
+      "id": "wide-build2",
+      "operation": "独立重建 x=80",
+      "expected": {
+        "raw": 60,
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "status": "waiting",
+        "field": "80",
+        "step": 2
+      },
+      "actual": {
+        "raw": 60,
+        "aria": 60,
+        "label": 60,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "field": "80",
+        "error": "",
+        "selected": "当前 · 压缩 计入 40 / 50 点",
+        "position": 696,
+        "travel": 576,
+        "probe": [
+          725,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-build2.png",
+      "log": "replay.json"
+    },
+    {
+      "id": "wide-build3",
+      "operation": "独立重建 x=24",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "24",
+        "step": 3
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "24",
+        "error": "",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          474,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-build3.png",
+      "log": "replay.json"
+    },
+    {
+      "id": "phone-build1",
+      "operation": "独立重建 x=24",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "24",
+        "step": 1
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "24",
+        "error": "",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-build1.png",
+      "log": "replay.json"
+    },
+    {
+      "id": "phone-build2",
+      "operation": "独立重建 x=80",
+      "expected": {
+        "raw": 60,
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "status": "waiting",
+        "field": "80",
+        "step": 2
+      },
+      "actual": {
+        "raw": 60,
+        "aria": 60,
+        "label": 60,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "field": "80",
+        "error": "",
+        "selected": "当前 · 压缩 计入 40 / 50 点",
+        "position": 696,
+        "travel": 576,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-build2.png",
+      "log": "replay.json"
+    },
+    {
+      "id": "phone-build3",
+      "operation": "独立重建 x=24",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "24",
+        "step": 3
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "24",
+        "error": "",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-build3.png",
+      "log": "replay.json"
+    }
+  ],
+  "faults": []
+}

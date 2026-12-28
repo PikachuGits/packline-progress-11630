@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 369">
+<title>工序线 03 · 轨道剖视</title>
+<defs>
+ <pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#95b6b2" stroke-opacity=".1"/></pattern>
+ <pattern id="steel" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0H8V12H0" fill="#739097"/></pattern>
+ <pattern id="hazard" width="23" height="21" patternUnits="userSpaceOnUse" patternTransform="skewX(-28)"><rect width="12" height="21" fill="#263941"/><rect x="12" width="11" height="21" fill="#ffb538"/></pattern>
+ <pattern id="rollers" width="40" height="32" patternUnits="userSpaceOnUse"><circle cx="20" cy="16" r="14" fill="#0d202b"/><circle cx="20" cy="16" r="11" fill="#76959c"/><circle cx="20" cy="14" r="6" fill="#2f4954"/><path d="M16 14h8" stroke="#acf0d5" stroke-width="2"/></pattern>
+ <pattern id="rivets" width="35" height="20" patternUnits="userSpaceOnUse"><circle cx="17" cy="10" r="3.5" fill="#13232b"/><circle cx="17" cy="9" r="2.3" fill="#a5bcbc"/></pattern>
+ <pattern id="brace" width="114" height="83" patternUnits="userSpaceOnUse"><path d="M-1 78L56 8L115 78" stroke="#496770" stroke-width="11" fill="none"/></pattern>
+ <linearGradient id="base" x2="0" y2="1"><stop stop-color="#172b36"/><stop offset="1" stop-color="#385757"/></linearGradient>
+ <linearGradient id="lamp" x2="0" y2="1"><stop stop-color="#cfe9d4" stop-opacity=".3"/><stop offset="1" stop-color="#cfe9d4" stop-opacity="0"/></linearGradient>
+ <linearGradient id="strut"><stop stop-color="#517681"/><stop offset=".26" stop-color="#cbe0df"/><stop offset=".54" stop-color="#96b3b7"/><stop offset="1" stop-color="#2f4956"/></linearGradient>
+ <g id="lights"><rect width="120" height="13" fill="#456461" rx="3"/><rect x="8" y="10" width="104" height="5" fill="#fff8cf"/><path d="M8 15H112L186 228H-66Z" fill="url(#lamp)"/></g>
+ <g id="gear"><circle r="40" fill="none" stroke="#6d8c8b" stroke-width="15" stroke-dasharray="12.6 8.34"/><circle r="32" fill="#162932" stroke="#6d8c8b" stroke-width="7"/><path d="M0 -33V33M-33 0H33" stroke="#6d8c8b" stroke-width="11"/><circle r="10" fill="#22353c" stroke="#7b999d" stroke-width="6"/></g>
+ <g id="buttress"><path d="M0 0H74V359H0" fill="#30464c"/><path d="M0 0H9V333H0M69 0H74V352H69" fill="#638189"/><path d="M10 82L62 157V169L10 94ZM10 171L62 246V258L10 183Z" fill="#6e8b92"/><rect x="9" y="111" width="54" height="8" fill="#1d333e"/><rect x="9" y="183" width="54" height="8" fill="#1d333e"/><rect x="0" y="331" width="74" height="14" fill="url(#hazard)"/></g>
+</defs>
+<rect width="1200" height="369" fill="url(#base)"/><rect width="1200" height="369" fill="url(#mesh)"/>
+<path d="M-10 140H144V81H240V140H349Q380 140 380 178V230M662 252V144H690V211H740V187H885V225H930V125H1220" fill="none" stroke="#344e54" stroke-width="14"/>
+<path d="M0 130H134V71H247V131H327M762 178H881V169H922V115H1200" fill="none" stroke="#799198" stroke-width="3"/>
+<path d="M36 260V216H156V191H236V245H270V177H354V237H572V206H750V243H870V184H991V235H1190V272Z" fill="#1b3038"/>
+<g fill="#669092" opacity=".6"><rect width="13" height="7" x="43" y="250"/><rect width="13" height="7" x="86" y="247"/><rect width="13" height="7" x="129" y="250"/><rect width="13" height="7" x="172" y="247"/><rect width="13" height="7" x="215" y="250"/><rect width="13" height="7" x="258" y="247"/><rect width="13" height="7" x="301" y="250"/><rect width="13" height="7" x="344" y="247"/><rect width="13" height="7" x="387" y="250"/><rect width="13" height="7" x="430" y="247"/><rect width="13" height="7" x="473" y="250"/><rect width="13" height="7" x="516" y="247"/><rect width="13" height="7" x="559" y="250"/><rect width="13" height="7" x="602" y="247"/><rect width="13" height="7" x="645" y="250"/><rect width="13" height="7" x="688" y="247"/><rect width="13" height="7" x="731" y="250"/><rect width="13" height="7" x="774" y="247"/><rect width="13" height="7" x="817" y="250"/><rect width="13" height="7" x="860" y="247"/><rect width="13" height="7" x="903" y="250"/><rect width="13" height="7" x="946" y="247"/><rect width="13" height="7" x="989" y="250"/><rect width="13" height="7" x="1032" y="247"/><rect width="13" height="7" x="1075" y="250"/><rect width="13" height="7" x="1118" y="247"/><rect width="13" height="7" x="1161" y="250"/></g>
+<g id="wheel" transform="translate(801 173)"><use href="#gear"/></g>
+<g id="smallWheel" transform="translate(862 198) scale(.55)"><use href="#gear"/></g>
+<use href="#buttress" x="8"/><use href="#buttress" x="1118"/>
+<use href="#lights" x="160" y="48"/><use href="#lights" x="530" y="48"/><use href="#lights" x="897" y="48"/>
+<rect width="1200" height="44" fill="#122128"/><rect y="3" width="1200" height="27" fill="url(#steel)"/><rect y="4" width="1200" height="8" fill="#8ea9a7"/><rect y="32" width="1200" height="15" fill="#577374"/><rect y="38" width="1200" height="5" fill="#a5c7c2"/>
+<g fill="#deefe7" font-family="monospace" font-size="21" font-weight="bold" opacity=".67"><text x="119" y="99">01</text><text x="540" y="99">02</text><text x="1044" y="99">03</text></g>
+<path d="M0 339H1200V369H0" fill="#112329"/><rect x="68" y="292" width="1062" height="66" fill="url(#brace)"/>
+<path d="M0 328H1200" stroke="#9bb5ad" stroke-width="6"/><rect x="0" y="334" width="1200" height="16" fill="#233842"/>
+<rect y="265" width="1200" height="47" rx="9" fill="#11232d"/><rect y="256" width="1200" height="45" fill="#344d52"/><rect y="256" width="1200" height="32" fill="url(#rollers)" id="belt"/><path d="M0 254H1200" stroke="#9fb2a3" stroke-width="7"/><path d="M0 300H1200" stroke="#688890" stroke-width="12"/><rect y="290" width="1200" height="20" fill="url(#rivets)"/>
+<rect x="100" y="312" width="1000" height="34" rx="8" fill="#102329"/>
+<rect x="120" y="324" width="960" height="10" rx="3" fill="#324d55"/>
+<rect id="travel" x="120" y="324" width="307.2" height="10" rx="3" fill="#7af4b5"/>
+<path d="M312 319V340M792 319V340" stroke="#fff0b8" stroke-width="4"/>
+<g id="cargo" transform="translate(427.2,0)">
+ <ellipse cx="0" cy="252" rx="98" ry="5" fill="#132429" opacity=".65"/>
+ <g id="head">
+  <path d="M-57 39H57V57H-57Z" fill="#0c2129"/><rect x="-31" y="48" width="62" height="86" fill="#13242a"/><rect id="piston" x="-25" y="53" width="50" height="83" fill="url(#strut)"/>
+  <rect x="-80" y="6" width="160" height="50" rx="6" fill="#7c2e1e"/><rect x="-80" y="3" width="160" height="46" rx="6" fill="#ff6631"/>
+  <path d="M-73 13H73" stroke="#ffac72" stroke-width="5"/><rect x="-51" y="22" width="102" height="18" fill="url(#hazard)"/>
+  <circle cx="-65" cy="30" r="5" fill="#773c32"/><circle cx="65" cy="30" r="5" fill="#773c32"/>
+  <g id="press" transform="translate(0 108)">
+   <rect x="-67" y="-8" width="134" height="24" rx="5" fill="#ff7c36"/><rect x="-62" y="9" width="124" height="11" fill="#222e36"/>
+   <rect x="-50" y="14" width="100" height="6" rx="2" fill="#fffcd3"/>
+   <path id="beam" d="M-48 19H48L74 125H-74Z" fill="url(#lamp)"/>
+  </g>
+ </g>
+ <g id="uplink" style="display:none" stroke="#81ebd8" fill="none" stroke-width="6" stroke-linecap="round"><path d="M-22 59L0 44L22 59M-22 82L0 67L22 82M-22 106L0 91L22 106"/></g>
+ <g id="parcel">
+  <g id="open">
+   <rect x="-60" y="176" width="120" height="28" fill="#975020"/>
+   <path d="M-62 178L-91 147L-114 155L-81 187ZM62 178L91 147L114 155L81 187Z" fill="#ffd082"/>
+   <g id="layers" transform="translate(0 0)">
+    <rect x="-48" y="136" width="96" height="20" rx="4" fill="#d2eee5"/>
+    <path d="M-36 145H22" stroke="#427375" stroke-width="4"/>
+    <rect x="-48" y="157" width="96" height="22" rx="3" fill="#64c5bf"/>
+    <rect x="-48" y="177" width="96" height="19" rx="2" fill="#117574"/>
+   </g>
+  </g>
+  <rect x="-76" y="181" width="152" height="69" fill="#f7b156"/>
+  <path d="M-76 181H-56V250H-76ZM63 181H76V250H63Z" fill="#d18037"/>
+  <rect x="-79" y="177" width="158" height="13" fill="#ffd085"/>
+  <path d="M-75 190H74" stroke="#a96431" stroke-width="4"/>
+  <rect x="-43" y="201" width="54" height="36" rx="3" fill="#fffad7"/>
+  <path d="M-36 208H1M-36 213H-13M-36 218H-9" stroke="#2c454a" stroke-width="2"/>
+  <path d="M-36 228H4" stroke="#142b31" stroke-dasharray="2 2 3 1 1 3" stroke-width="8"/>
+  <path d="M24 216L30 207L36 216M30 209V228M40 216L46 207L52 216M46 209V228M24 232H52" stroke="#844c29" stroke-width="4" fill="none"/>
+  <g id="seal" style="display:none">
+   <rect x="-78" y="170" width="156" height="14" fill="#f8ba62"/><path d="M-10 170H9V205L0 200L-10 205Z" fill="#8b5228"/>
+   <circle cy="134" r="25" fill="#7af4b5"/><path d="M-12 134L-3 144L14 123" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#0e443b"/>
+  </g>
+ </g>
+<g id="scanner" style="display:none">
+ <rect x="-80" y="0" width="160" height="10" fill="#51ffd9" opacity=".35"/><path d="M-80 5H80" stroke="#b1fff9" stroke-width="3"/>
+</g>
+</g>
+</svg>

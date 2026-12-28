@@ -1,0 +1,850 @@
+{
+  "ACCEPTANCE.md": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "独立拟写",
+    "purpose": "题包说明与授权",
+    "sha256": "749a1f63c7b573a0cd18e35ad9aa6213fae36ce22e5a345e2ac0a72f46d23951"
+  },
+  "README.md": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "独立拟写",
+    "purpose": "题包说明与授权",
+    "sha256": "5c823995192325bf50e620717348b6c2f41deb8ecd0dbc2769b44e57d2821599"
+  },
+  "SOURCES.md": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "独立拟写",
+    "purpose": "题包说明与授权",
+    "sha256": "4e301044c58cd9bc0f1c490942166b98520a6e91300c1fe655be36fbbe15bc51"
+  },
+  "brief/commission.md": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "独立拟写",
+    "purpose": "客户使用场景与两轮委托",
+    "sha256": "1447e8a0a19d31933d7b6097a2238fe451189dc9ea99e4d1e01f9b797ce7d2b9"
+  },
+  "inputs/README.md": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "独立拟写数据字典",
+    "purpose": "发题输入",
+    "sha256": "35ae09e8adf8c261f1be5a90ab5dbaf1a961e7a38f207abd88998a16441d47fa"
+  },
+  "inputs/case.json": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "独立编排数字、结构和时间字段",
+    "purpose": "发题输入",
+    "sha256": "9324881855cc62e5a512e0be39c40cdbf1923f66337b6224b7920970137898b1"
+  },
+  "inputs/desktop.svg": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "桌面布局矢量标注",
+    "purpose": "发题输入",
+    "sha256": "a158ce289193a8a1a12c4f13f2ed6451455d3cf9ba1cf36e18181bc34b0d14f5"
+  },
+  "inputs/phone.svg": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "手机布局矢量标注",
+    "purpose": "发题输入",
+    "sha256": "4fc2237fde8b6ace136d7885e173668e56fbb8a05ef9e775a25f1d41a193eb29"
+  },
+  "inputs/workshop.svg": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "分层车间、压头、纸堆、轨道、扫描线、箭头与封条",
+    "purpose": "发题输入",
+    "sha256": "a2d6ae87fff380ccae7aa0affe9b929b2e95995173b316a7b713c87f404c352b"
+  },
+  "licenses/playwright/LICENSE": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+  },
+  "licenses/playwright/NOTICE": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+  },
+  "licenses/playwright/ThirdPartyNotices.txt": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "b17ac0bd6f4b8207e440639cc8e0ba1bf1d9eaf9b12236764ab93b346c7abd8e"
+  },
+  "licenses/playwright/lib/matchers/expect.js.LICENSE": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "1430642774a958cc1734cf56f0b05d3d4c03a17205e83b0f14bf172a1d9767ad"
+  },
+  "licenses/playwright/lib/transform/babelBundle.js.LICENSE": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "2018f402988d0cff56531005b77bce7c2816a34d0c157ecb510043abd41b1ad3"
+  },
+  "licenses/playwright/lib/transform/esmLoader.js.LICENSE": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "474a8373ea4d980c07874bffb7c47b057eb2aa4fe5917cf67e3d3035e7322c38"
+  },
+  "licenses/playwright-core/LICENSE": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright-core@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+  },
+  "licenses/playwright-core/NOTICE": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright-core@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+  },
+  "licenses/playwright-core/ThirdPartyNotices.txt": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright-core@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "a549d329bad8806fe279f0ecae0fc0270dec7e7c2dc8ec10f90e394f7c32b144"
+  },
+  "licenses/playwright-core/lib/serverRegistry.js.LICENSE": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright-core@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "3098a6efcbc11752cbdf6075fa65480f5470f78c8d981fab9c0796dc9a41cefe"
+  },
+  "licenses/playwright-core/lib/utilsBundle.js.LICENSE": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright-core@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "028005f9a80aa21866d959a6feca478bdf4d3563e773641196dcfc84917aef4f"
+  },
+  "licenses/playwright-core/lib/webp_codec.LICENSE": {
+    "author": "Microsoft 及随附组件作者",
+    "version": "1.66.0",
+    "license": "Apache-2.0，附属组件见上游原文",
+    "method": "npm 安装后逐字节保留，来源 playwright-core@1.66.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "995c7ee35aceb7666829b7a501ca89c0864e12b493c1174b155774ab1e03d831"
+  },
+  "licenses/pngjs/LICENSE": {
+    "author": "pngjs 贡献者",
+    "version": "7.0.0",
+    "license": "MIT",
+    "method": "npm 安装后逐字节保留，来源 pngjs@7.0.0",
+    "purpose": "第三方许可或声明",
+    "sha256": "be75ef59c5cf59715588a17a82dff7dd3e83c4dba3c458676bb9311e05fbedc5"
+  },
+  "offline.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Node.js 独立编写",
+    "purpose": "验收、定量复算和反例",
+    "sha256": "dc049a952bdb8565b73816383568a35ed014c47bb48003ce47a3a06752542087"
+  },
+  "reference/.npmrc": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "项目配置或操作说明",
+    "purpose": "成品实现、构建与运行",
+    "sha256": "6e55aa84f7394184d4e5b26e38bbc5dcb099de321e5ceca2ddad0474a2a66ec5"
+  },
+  "reference/README.md": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "项目配置或操作说明",
+    "purpose": "成品实现、构建与运行",
+    "sha256": "a929f12eb3111cf5be686619aa81fc19778f638d610480a76db917763eb50bbe"
+  },
+  "reference/dist/case.json": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "复制自 inputs/case.json",
+    "purpose": "静态运行",
+    "sha256": "9324881855cc62e5a512e0be39c40cdbf1923f66337b6224b7920970137898b1"
+  },
+  "reference/dist/engine.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "复制自 reference/src/engine.mjs",
+    "purpose": "静态运行",
+    "sha256": "b3314866ecd9c79fa178c95a4085937cdeed833bc12f75511d10e57f09d78577"
+  },
+  "reference/dist/index.html": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "复制自 reference/src/index.html",
+    "purpose": "静态运行",
+    "sha256": "a974ae3b72cce826f5b7efa2fec66cd2050f6191b47736debcc8e4d0fb655a32"
+  },
+  "reference/dist/main.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "复制自 reference/src/main.mjs",
+    "purpose": "静态运行",
+    "sha256": "c66f60146455ac222125f1c46cba492cc370ac826617604ca97cc3c36335a8b6"
+  },
+  "reference/dist/style.css": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "复制自 reference/src/style.css",
+    "purpose": "静态运行",
+    "sha256": "826a8f77d7d0f7be0f2cb12b3462135b2914489d8b9b03aad62201a34b8c595c"
+  },
+  "reference/dist/workshop.svg": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "复制自 inputs/workshop.svg",
+    "purpose": "静态运行",
+    "sha256": "a2d6ae87fff380ccae7aa0affe9b929b2e95995173b316a7b713c87f404c352b"
+  },
+  "reference/package-lock.json": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "同版本项目锁定的 npm 依赖元数据，按当前工程配置校对",
+    "purpose": "成品实现、构建与运行",
+    "sha256": "7d9b1497b062fc09554ad9e2acda26022f10c79bbc3cdba9b89433e58bee8658"
+  },
+  "reference/package.json": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "项目配置或操作说明",
+    "purpose": "成品实现、构建与运行",
+    "sha256": "247641d23e976cae09275e56c8e0a009070db1a6fd078f9e311bde9612c43295"
+  },
+  "reference/scripts/build.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "原生网页与 Node.js 脚本",
+    "purpose": "成品实现、构建与运行",
+    "sha256": "332461e2324c155415d22c5a40a0739a1cd2ff6f8731916613aa85c215370274"
+  },
+  "reference/scripts/serve.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "原生网页与 Node.js 脚本",
+    "purpose": "成品实现、构建与运行",
+    "sha256": "f8efd7a2b066ab4988eee5b9a492aa5a883bb595f0d020389b7b6ae2b241e4ae"
+  },
+  "reference/src/engine.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "原生网页与 Node.js 脚本",
+    "purpose": "成品实现、构建与运行",
+    "sha256": "b3314866ecd9c79fa178c95a4085937cdeed833bc12f75511d10e57f09d78577"
+  },
+  "reference/src/index.html": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "原生网页与 Node.js 脚本",
+    "purpose": "成品实现、构建与运行",
+    "sha256": "a974ae3b72cce826f5b7efa2fec66cd2050f6191b47736debcc8e4d0fb655a32"
+  },
+  "reference/src/main.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "原生网页与 Node.js 脚本",
+    "purpose": "成品实现、构建与运行",
+    "sha256": "c66f60146455ac222125f1c46cba492cc370ac826617604ca97cc3c36335a8b6"
+  },
+  "reference/src/style.css": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "原生网页与 Node.js 脚本",
+    "purpose": "成品实现、构建与运行",
+    "sha256": "826a8f77d7d0f7be0f2cb12b3462135b2914489d8b9b03aad62201a34b8c595c"
+  },
+  "rubric/README.md": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "独立拟写",
+    "purpose": "判分、独立性与证据索引",
+    "sha256": "4ef436db1712c7b50fa7cdab98a49c9cff76ec343e7a11cea6650ab774ba5255"
+  },
+  "rubric/audit.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Node.js 独立编写",
+    "purpose": "验收、定量复算和反例",
+    "sha256": "38d1d419bcc7838f4259179793be06bc06f7aaf4df7ec006b35c4a6217dd2906"
+  },
+  "rubric/cases.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Node.js 独立编写",
+    "purpose": "验收、定量复算和反例",
+    "sha256": "d1ad740c86535ddb2a760fc442aa17e29f471912abb4ce15f1e514aae25ee3b7"
+  },
+  "rubric/evidence/fault.log": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "本机脚本执行导出",
+    "purpose": "可复查的测试证据",
+    "sha256": "0d56069233c59f722f342a7652b6e4a295d95bb50ca8fc1ee5c0a5686cf7eebb"
+  },
+  "rubric/evidence/offline.log": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "本机脚本执行导出",
+    "purpose": "可复查的测试证据",
+    "sha256": "83c2749686f8d45519d45f290fd55e05324e72ba881b42d44a6531d90c038f91"
+  },
+  "rubric/evidence/phone-almost.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "ccf21743d9bf27550e2a9d9e7a83b9acb0b7140a0a4d6090f0acf6bf37090f90"
+  },
+  "rubric/evidence/phone-build1.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "c3fe2bcd1f5b24933b24bd6ac5a940f18d010a491ce41ca9ff259a19926f70dc"
+  },
+  "rubric/evidence/phone-build2.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "2938ac62fbff795122def5f324e8663c809068149dc1c9b45795bbea22b418e8"
+  },
+  "rubric/evidence/phone-build3.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "61f55c31bf8fdfdc40fa50590ba96b66b549f33f26ce55e2a15d411607c0eb48"
+  },
+  "rubric/evidence/phone-decimal.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "0d13e6b6390585a054ee94601c2e08649c61369a475b0999a7d7241e3f1f38c0"
+  },
+  "rubric/evidence/phone-done.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "1cd95e4b57316d289212b04487f91a037a23d93f1ac3f4562d72e96f496bf3e8"
+  },
+  "rubric/evidence/phone-edit.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "a9eaa9815e7f0156d8530aaace8cf625a6ab1a45ab3e64df3df66bb271395ab6"
+  },
+  "rubric/evidence/phone-empty.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "42d2b14427b1df410da54606709f05f33f533afd84a81276f15475f0e8cb4f70"
+  },
+  "rubric/evidence/phone-fail.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "e52b5b3f8756e507fb90989b000e8a725ae75f4abd462d51e39264742cc25102"
+  },
+  "rubric/evidence/phone-forward.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "a9eaa9815e7f0156d8530aaace8cf625a6ab1a45ab3e64df3df66bb271395ab6"
+  },
+  "rubric/evidence/phone-negative.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "f9b86676eafff5eff1fa6272d363700c4680cd339b7d7ef7607e8fbb1d993d66"
+  },
+  "rubric/evidence/phone-next.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "e33b995d08769c5a0e2ba862565489d532eb1fdacb6a47c2bc1426b50b675b78"
+  },
+  "rubric/evidence/phone-overflow.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "eb92b5db1e75234acfd0b7314969516215cf33b241fd2cb9f584a113065fbe3d"
+  },
+  "rubric/evidence/phone-pause.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "61cb357ef64811438e4afbc1327c133a9e93def9359e304d350154bcddbf5e6a"
+  },
+  "rubric/evidence/phone-precision.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "bd1b1cb9eba13c6c668b861a015af32c046841c1dd2f3caf5131d0c4f13f39ce"
+  },
+  "rubric/evidence/phone-reset.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "b2c0744888e6ed8a574470458b919f89975a5a7479ac8e05c1209b51b652667a"
+  },
+  "rubric/evidence/phone-resume.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "391c897a3aac63cbd0eff7b3c775180f29635d6311ba1244bca88c4f8a90b2c6"
+  },
+  "rubric/evidence/phone-retry.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "998bb5f27c7820f7501ce118d90718bc80477352f99d191d7bee18e2070de5ef"
+  },
+  "rubric/evidence/phone-reverse.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "a99d25056da5f4b92a813ff891697b579c49fad368324147563f99f7189dc29c"
+  },
+  "rubric/evidence/phone-scan.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "4e43519b018d7aa5487aad161b6c74840bf0e5388c687fb1ae26b80828698f98"
+  },
+  "rubric/evidence/phone-scanLast.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "aafc8ca0a8f2c8ead3b5acf79692cd7e05659f71849dbe839f4e3f4ae4f1b025"
+  },
+  "rubric/evidence/phone-select.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "7e8c7dfa4c0f385fd050835e23825dd01d6af3069d3f55d41c6f90c3e351e081"
+  },
+  "rubric/evidence/phone-start.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "61f55c31bf8fdfdc40fa50590ba96b66b549f33f26ce55e2a15d411607c0eb48"
+  },
+  "rubric/evidence/phone-step.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "a6a780f876e9efc507abd3485e7e7b4f60abcc179c3ad1d667b45e3e324a2d5d"
+  },
+  "rubric/evidence/phone-upload.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "d72ce67865d78172c996b3a92dc704f852a2b4041b46d51f345db9d4014c5cbb"
+  },
+  "rubric/evidence/phone-zero.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "fcff54ff0fc5ccbc8ef7739c9eb7c188f919323f6b4633a48a2eedae7d777fdf"
+  },
+  "rubric/evidence/phone-zip.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "f1f52bccf9d48b4e9c5f1d9c8441c7692e022922000ca2e534733e814a8a8fc0"
+  },
+  "rubric/evidence/replay.json": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "本机脚本执行导出",
+    "purpose": "可复查的测试证据",
+    "sha256": "459269f8bb3c0633b76b01fdfbc5820266cbe52fc585bdeb104349c45e5016d4"
+  },
+  "rubric/evidence/replay.log": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "本机脚本执行导出",
+    "purpose": "可复查的测试证据",
+    "sha256": "798a5745f49d20a75da9ce87b63e98a55e5bb1469eec026a81abed9ab0d8f6c3"
+  },
+  "rubric/evidence/session.json": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "本机脚本执行导出",
+    "purpose": "可复查的测试证据",
+    "sha256": "67599f79e92b2982cef0db6e264543485bbf09ea020827c086d60fa7f0709757"
+  },
+  "rubric/evidence/session.log": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "本机脚本执行导出",
+    "purpose": "可复查的测试证据",
+    "sha256": "add3c756d3f2043f13534a027dbcf32eefcdba205a84511a1777e8d94353aa8b"
+  },
+  "rubric/evidence/wide-almost.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "aa4c9207c557e813a62b71d1319ebd6cfe78302125763e5e3bac41dbef92d724"
+  },
+  "rubric/evidence/wide-build1.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "a5c8850a82748a9d39807a95a89227aa3c3ff9d348b09098146b0edfeff1760a"
+  },
+  "rubric/evidence/wide-build2.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "dbb0b4c3b49d37a1c23918ee464ea97d59e121dff4fc319d7b5d0f2c206df8a2"
+  },
+  "rubric/evidence/wide-build3.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "a5c8850a82748a9d39807a95a89227aa3c3ff9d348b09098146b0edfeff1760a"
+  },
+  "rubric/evidence/wide-decimal.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "580e93f3b72e4f4b6f1135ab8aae40ea0d2bf7c6e032042e85e3d8161cd7fc3b"
+  },
+  "rubric/evidence/wide-done.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "5e89f705143b05cd553612ad10b4b318c985e0ca2b81a8f6a47a540fad4e9f60"
+  },
+  "rubric/evidence/wide-edit.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "e147ecc7f08516b944a73d4fcb77c101717a55ecf8c9d710c61e1e197a9ec274"
+  },
+  "rubric/evidence/wide-empty.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "bbfd03508d6830fad694e5f87075bca8a752ad856d570138752e5f597c47e36d"
+  },
+  "rubric/evidence/wide-fail.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "e4f2e937e9c400e74cac26867d320e6aed7507068ba7a5f97b70b1f0d6ed940a"
+  },
+  "rubric/evidence/wide-forward.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "e147ecc7f08516b944a73d4fcb77c101717a55ecf8c9d710c61e1e197a9ec274"
+  },
+  "rubric/evidence/wide-negative.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "f6a7e1638dd94408321ae1bbb8cf35dbe66ea6a4ee20d107857706b5a7de7d36"
+  },
+  "rubric/evidence/wide-next.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "4e24addcdd7b4803211218f60a0b484152b1600cdf6a09d41a801d6bd9d83d6b"
+  },
+  "rubric/evidence/wide-overflow.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "bb893f9896ae0d846f27bb868ba866ef31340d07e371cbde27c8e6d1c838633d"
+  },
+  "rubric/evidence/wide-pause.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "913dfa1df9346798fd9eea8a25a9a730ebe91d91d13bfaa844130c8fc78a80d4"
+  },
+  "rubric/evidence/wide-precision.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "f56b2e768fd1f246e37b968f84939d07a20c3da04145968dce7cb3deeef1f4ae"
+  },
+  "rubric/evidence/wide-reset.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "0ed7fb7085218e846f29e1d3bd8d875effcb2a458eb31f6fc0854414ee749695"
+  },
+  "rubric/evidence/wide-resume.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "2817cb03f27beaec4cb011bf38a609edde8f9bff1db42cb79bf6b6df1cfa74de"
+  },
+  "rubric/evidence/wide-retry.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "6b5e25947baa1f0f559cae255b526cd112d2ffdcc230bd922693e98ef7e4f847"
+  },
+  "rubric/evidence/wide-reverse.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "381053f6df0c645ba4c21bd9528f32502d78c00995319eacaacb08f9ff5dc253"
+  },
+  "rubric/evidence/wide-scan.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "e8a60b19e01cb1f319473023413fc79dfd98ae71d585038749ca63cede1512a2"
+  },
+  "rubric/evidence/wide-scanLast.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "b1fc6f9870be8df25e902374cec6e6c84940a7741602d9b59ad4248047c4a443"
+  },
+  "rubric/evidence/wide-select.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "a6fa7c29088bfc84e0752bc5d1dbfdfb74534e5943f9448c5106a1021d68715f"
+  },
+  "rubric/evidence/wide-start.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "a5c8850a82748a9d39807a95a89227aa3c3ff9d348b09098146b0edfeff1760a"
+  },
+  "rubric/evidence/wide-step.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "f08a0a6b2d605de9ed13ce48f58481eb1ec1f837f01a45a3a8f95c1948e91ddb"
+  },
+  "rubric/evidence/wide-upload.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "869aceccf8fa9972222d88b8576a4ffae1703280e08052163da8e3982f0b13a5"
+  },
+  "rubric/evidence/wide-zero.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "0f187096b79c9e9803735e68e42cc846b97d49fdbcf58613a12db2c38b099403"
+  },
+  "rubric/evidence/wide-zip.png": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Playwright 1.66.0 + Chromium 160 实机截图",
+    "purpose": "可复查的测试证据",
+    "sha256": "c9078005d632427ff0105cdcd477a6bd1b0c2c58b8b3d003ff67b12092e89a9c"
+  },
+  "rubric/index.md": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "独立拟写",
+    "purpose": "判分、独立性与证据索引",
+    "sha256": "7e140e56284b865d445a7c053cbcc02358258536a74481cd2988a30567b6e0f0"
+  },
+  "rubric/test.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Node.js 独立编写",
+    "purpose": "验收、定量复算和反例",
+    "sha256": "a804c2351b5e3eaf98b5743d8183dc5aa5c97e8cd87108d0d79b2879327dd481"
+  },
+  "rubric/uniqueness.md": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "独立拟写",
+    "purpose": "判分、独立性与证据索引",
+    "sha256": "a4f9519f6b1febde2c0705374692a9bdeb237412ea061dda1e7db9db3740c5d4"
+  },
+  "verify.mjs": {
+    "author": "本题制作方（AI 辅助）",
+    "version": "1.0.0",
+    "license": "SOURCES.md 原创许可，仅本单客户、平台及其授权的使用者",
+    "method": "Node.js 独立编写",
+    "purpose": "验收、定量复算和反例",
+    "sha256": "2b9af5e824429582121cf1f5b11f7217a5da9136fc65a24b7d5915baf8e4fbb0"
+  }
+}

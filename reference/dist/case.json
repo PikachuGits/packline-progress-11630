@@ -1,0 +1,10 @@
+{
+  "x": 24,
+  "weights": [20,50,30],
+  "rail": {"left": 120, "right": 1080},
+  "events": [
+    {"id":"check", "step": 10, "delay": 180},
+    {"id":"zip", "step": 4, "delay": 260},
+    {"id":"send", "step": 5, "delay": 200}
+  ]
+}

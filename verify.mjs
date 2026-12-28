@@ -1,0 +1,26 @@
+import {spawnSync} from 'node:child_process'
+import {fileURLToPath} from 'node:url'
+const cwd=fileURLToPath(new URL('./reference/',import.meta.url))
+function run(cmd,want=0,expect){
+ const [bin,...args]=cmd.split(' ')
+ const r=spawnSync(bin,args,{cwd,timeout:300000,encoding:'utf8',shell:process.platform==='win32'})
+ const out=(r.stdout||'')+(r.stderr||'')
+ console.log('$ '+cmd)
+ if(want===0)process.stdout.write(out)
+ else console.log(out.match(expect)?.[0]||'未检测到指定反例')
+ if(r.error||r.status!==want||expect&&!expect.test(out))throw Error(cmd+' 未达到预期退出码或输出 '+String(r.error??r.status))
+ console.log('exit='+r.status+(want?' 预期反例':''))
+}
+run('node -v')
+run('npm -v')
+run('node ../offline.mjs')
+run('npm ci')
+run('npx playwright install chromium')
+run('npm run audit:files')
+run('npm run build')
+run('npm test')
+run('npm run replay')
+run('npm run fault',1,/第2步 x=80 期望 60 实际 32/)
+run('node ../rubric/audit.mjs --missing',1,/缺失证据 rubric\/evidence\/phone-done.png/)
+run('npm run audit:files')
+console.log('整体验收通过')

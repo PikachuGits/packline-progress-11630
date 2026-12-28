@@ -1,0 +1,2286 @@
+{
+  "engine": "160.0.8195.19",
+  "screens": [
+    [
+      "wide",
+      1280,
+      900
+    ],
+    [
+      "phone",
+      390,
+      844
+    ]
+  ],
+  "notes": [
+    {
+      "id": "wide-start",
+      "operation": "初始进度",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "24"
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "24",
+        "error": "",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          474,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-start.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-edit",
+      "operation": "确认 80",
+      "expected": {
+        "raw": 60,
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "status": "waiting",
+        "field": "80"
+      },
+      "actual": {
+        "raw": 60,
+        "aria": 60,
+        "label": 60,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "field": "80",
+        "error": "",
+        "selected": "当前 · 压缩 计入 40 / 50 点",
+        "position": 696,
+        "travel": 576,
+        "probe": [
+          725,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-edit.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-select",
+      "operation": "查看上传权重",
+      "expected": {
+        "raw": 60,
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "status": "waiting",
+        "field": "80",
+        "selected": "选中 · 上传"
+      },
+      "actual": {
+        "raw": 60,
+        "aria": 60,
+        "label": 60,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "field": "80",
+        "error": "",
+        "selected": "选中 · 上传 计入 0 / 30 点",
+        "position": 696,
+        "travel": 576,
+        "probe": [
+          725,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-select.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-reset",
+      "operation": "连续两次重置",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "24",
+        "selected": "当前 · 压缩"
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "24",
+        "error": "",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          474,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-reset.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-empty",
+      "operation": "拒绝输入 \"\"",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "",
+        "invalid": true
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "",
+        "error": "x 压缩完成率为 0 至 100 的数字，最多两位小数",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          474,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-empty.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-negative",
+      "operation": "拒绝输入 \"-1\"",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "-1",
+        "invalid": true
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "-1",
+        "error": "x 压缩完成率为 0 至 100 的数字，最多两位小数",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          474,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-negative.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-precision",
+      "operation": "拒绝输入 \"1.001\"",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "1.001",
+        "invalid": true
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "1.001",
+        "error": "x 压缩完成率为 0 至 100 的数字，最多两位小数",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          474,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-precision.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-overflow",
+      "operation": "拒绝输入 \"101\"",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "101",
+        "invalid": true
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "101",
+        "error": "x 压缩完成率为 0 至 100 的数字，最多两位小数",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          474,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-overflow.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-zero",
+      "operation": "压缩尚未开始",
+      "expected": {
+        "raw": 20,
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "status": "waiting",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 20,
+        "aria": 20,
+        "label": 20,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 压缩 计入 0 / 50 点",
+        "position": 312,
+        "travel": 192,
+        "probe": [
+          367,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-zero.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-decimal",
+      "operation": "保留 12.35 输入精度",
+      "expected": {
+        "raw": 26.175,
+        "parts": [
+          100,
+          12.35,
+          0
+        ],
+        "status": "waiting",
+        "field": "12.35"
+      },
+      "actual": {
+        "raw": 26.175,
+        "aria": 26.175,
+        "label": 26.18,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          12.35,
+          0
+        ],
+        "field": "12.35",
+        "error": "",
+        "selected": "当前 · 压缩 计入 6.175 / 50 点",
+        "position": 371.2799987792969,
+        "travel": 251.27999999999997,
+        "probe": [
+          422,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-decimal.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-scan",
+      "operation": "重放到 540 ms",
+      "expected": {
+        "raw": 6,
+        "parts": [
+          30,
+          0,
+          0
+        ],
+        "status": "running",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 6,
+        "aria": 6,
+        "label": 6,
+        "status": "running",
+        "text": "校验 · 进行中",
+        "parts": [
+          30,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 校验 计入 6 / 20 点",
+        "position": 177.60000610351562,
+        "travel": 57.599999999999994,
+        "probe": [
+          241,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": true,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-scan.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-scanLast",
+      "operation": "校验末次回执前 1 ms",
+      "expected": {
+        "raw": 18,
+        "parts": [
+          90,
+          0,
+          0
+        ],
+        "status": "running",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 18,
+        "aria": 18,
+        "label": 18,
+        "status": "running",
+        "text": "校验 · 进行中",
+        "parts": [
+          90,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 校验 计入 18 / 20 点",
+        "position": 292.79998779296875,
+        "travel": 172.8,
+        "probe": [
+          349,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": true,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-scanLast.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-zip",
+      "operation": "校验完成",
+      "expected": {
+        "raw": 20,
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "status": "running",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 20,
+        "aria": 20,
+        "label": 20,
+        "status": "running",
+        "text": "压缩 · 进行中",
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 压缩 计入 0 / 50 点",
+        "position": 312,
+        "travel": 192,
+        "probe": [
+          367,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-zip.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-pause",
+      "operation": "暂停 20 秒",
+      "expected": {
+        "raw": 20,
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "status": "paused",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 20,
+        "aria": 20,
+        "label": 20,
+        "status": "paused",
+        "text": "压缩 · 已暂停",
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 压缩 计入 0 / 50 点",
+        "position": 312,
+        "travel": 192,
+        "probe": [
+          367,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-pause.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-resume",
+      "operation": "恢复后 154 ms",
+      "expected": {
+        "raw": 20,
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "status": "running",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 20,
+        "aria": 20,
+        "label": 20,
+        "status": "running",
+        "text": "压缩 · 进行中",
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 压缩 计入 0 / 50 点",
+        "position": 312,
+        "travel": 192,
+        "probe": [
+          367,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-resume.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-next",
+      "operation": "恢复后 155 ms",
+      "expected": {
+        "raw": 22,
+        "parts": [
+          100,
+          4,
+          0
+        ],
+        "status": "running",
+        "field": "4"
+      },
+      "actual": {
+        "raw": 22,
+        "aria": 22,
+        "label": 22,
+        "status": "running",
+        "text": "压缩 · 进行中",
+        "parts": [
+          100,
+          4,
+          0
+        ],
+        "field": "4",
+        "error": "",
+        "selected": "当前 · 压缩 计入 2 / 50 点",
+        "position": 331.20001220703125,
+        "travel": 211.2,
+        "probe": [
+          384,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-next.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-step",
+      "operation": "单步后暂停",
+      "expected": {
+        "raw": 24,
+        "parts": [
+          100,
+          8,
+          0
+        ],
+        "status": "paused",
+        "field": "8"
+      },
+      "actual": {
+        "raw": 24,
+        "aria": 24,
+        "label": 24,
+        "status": "paused",
+        "text": "压缩 · 已暂停",
+        "parts": [
+          100,
+          8,
+          0
+        ],
+        "field": "8",
+        "error": "",
+        "selected": "当前 · 压缩 计入 4 / 50 点",
+        "position": 350.3999938964844,
+        "travel": 230.39999999999998,
+        "probe": [
+          402,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-step.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-fail",
+      "operation": "距离回执 1 ms 时中断",
+      "expected": {
+        "raw": 24,
+        "parts": [
+          100,
+          8,
+          0
+        ],
+        "status": "error",
+        "field": "8"
+      },
+      "actual": {
+        "raw": 24,
+        "aria": 24,
+        "label": 24,
+        "status": "error",
+        "text": "压缩 · 中断，请重试",
+        "parts": [
+          100,
+          8,
+          0
+        ],
+        "field": "8",
+        "error": "",
+        "selected": "当前 · 压缩 计入 4 / 50 点",
+        "position": 350.3999938964844,
+        "travel": 230.39999999999998,
+        "probe": [
+          402,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-fail.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-retry",
+      "operation": "重试一个完整间隔",
+      "expected": {
+        "raw": 26,
+        "parts": [
+          100,
+          12,
+          0
+        ],
+        "status": "running",
+        "field": "12"
+      },
+      "actual": {
+        "raw": 26,
+        "aria": 26,
+        "label": 26,
+        "status": "running",
+        "text": "压缩 · 进行中",
+        "parts": [
+          100,
+          12,
+          0
+        ],
+        "field": "12",
+        "error": "",
+        "selected": "当前 · 压缩 计入 6 / 50 点",
+        "position": 369.6000061035156,
+        "travel": 249.60000000000002,
+        "probe": [
+          420,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-retry.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-forward",
+      "operation": "快速改值 24→12.35→80",
+      "expected": {
+        "raw": 60,
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "status": "waiting",
+        "field": "80"
+      },
+      "actual": {
+        "raw": 60,
+        "aria": 60,
+        "label": 60,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "field": "80",
+        "error": "",
+        "selected": "当前 · 压缩 计入 40 / 50 点",
+        "position": 696,
+        "travel": 576,
+        "probe": [
+          725,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-forward.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-reverse",
+      "operation": "快速改值 80→12.35→24",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "24"
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "24",
+        "error": "",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          474,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-reverse.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-upload",
+      "operation": "仅压缩满值",
+      "expected": {
+        "raw": 70,
+        "parts": [
+          100,
+          100,
+          0
+        ],
+        "status": "waiting",
+        "field": "100"
+      },
+      "actual": {
+        "raw": 70,
+        "aria": 70,
+        "label": 70,
+        "status": "waiting",
+        "text": "上传 · 等待启动",
+        "parts": [
+          100,
+          100,
+          0
+        ],
+        "field": "100",
+        "error": "",
+        "selected": "当前 · 上传 计入 0 / 30 点",
+        "position": 792,
+        "travel": 672,
+        "probe": [
+          815,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": false,
+        "scanner": false,
+        "uplink": true,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-upload.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-almost",
+      "operation": "重放 12299 ms",
+      "expected": {
+        "raw": 98.5,
+        "parts": [
+          100,
+          100,
+          95
+        ],
+        "status": "running",
+        "field": "100"
+      },
+      "actual": {
+        "raw": 98.5,
+        "aria": 98.5,
+        "label": 98.5,
+        "status": "running",
+        "text": "上传 · 进行中",
+        "parts": [
+          100,
+          100,
+          95
+        ],
+        "field": "100",
+        "error": "",
+        "selected": "当前 · 上传 计入 28.5 / 30 点",
+        "position": 1065.5999755859375,
+        "travel": 945.5999999999999,
+        "probe": [
+          1070,
+          440
+        ],
+        "seal": false,
+        "open": true,
+        "head": false,
+        "scanner": false,
+        "uplink": true,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-almost.png",
+      "log": "session.json"
+    },
+    {
+      "id": "wide-done",
+      "operation": "满值封箱，等候 25 秒",
+      "expected": {
+        "raw": 100,
+        "parts": [
+          100,
+          100,
+          100
+        ],
+        "status": "done",
+        "field": "100"
+      },
+      "actual": {
+        "raw": 100,
+        "aria": 100,
+        "label": 100,
+        "status": "done",
+        "text": "已封箱 · 任务完成",
+        "parts": [
+          100,
+          100,
+          100
+        ],
+        "field": "100",
+        "error": "",
+        "selected": "当前 · 上传 计入 30 / 30 点",
+        "position": 1080,
+        "travel": 960,
+        "probe": [
+          1083,
+          440
+        ],
+        "seal": true,
+        "open": false,
+        "head": false,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "wide-done.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-start",
+      "operation": "初始进度",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "24"
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "24",
+        "error": "",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-start.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-edit",
+      "operation": "确认 80",
+      "expected": {
+        "raw": 60,
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "status": "waiting",
+        "field": "80"
+      },
+      "actual": {
+        "raw": 60,
+        "aria": 60,
+        "label": 60,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "field": "80",
+        "error": "",
+        "selected": "当前 · 压缩 计入 40 / 50 点",
+        "position": 696,
+        "travel": 576,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-edit.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-select",
+      "operation": "查看上传权重",
+      "expected": {
+        "raw": 60,
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "status": "waiting",
+        "field": "80",
+        "selected": "选中 · 上传"
+      },
+      "actual": {
+        "raw": 60,
+        "aria": 60,
+        "label": 60,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "field": "80",
+        "error": "",
+        "selected": "选中 · 上传 计入 0 / 30 点",
+        "position": 696,
+        "travel": 576,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-select.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-reset",
+      "operation": "连续两次重置",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "24",
+        "selected": "当前 · 压缩"
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "24",
+        "error": "",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-reset.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-empty",
+      "operation": "拒绝输入 \"\"",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "",
+        "invalid": true
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "",
+        "error": "x 压缩完成率为 0 至 100 的数字，最多两位小数",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-empty.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-negative",
+      "operation": "拒绝输入 \"-1\"",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "-1",
+        "invalid": true
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "-1",
+        "error": "x 压缩完成率为 0 至 100 的数字，最多两位小数",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-negative.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-precision",
+      "operation": "拒绝输入 \"1.001\"",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "1.001",
+        "invalid": true
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "1.001",
+        "error": "x 压缩完成率为 0 至 100 的数字，最多两位小数",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-precision.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-overflow",
+      "operation": "拒绝输入 \"101\"",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "101",
+        "invalid": true
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "101",
+        "error": "x 压缩完成率为 0 至 100 的数字，最多两位小数",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-overflow.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-zero",
+      "operation": "压缩尚未开始",
+      "expected": {
+        "raw": 20,
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "status": "waiting",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 20,
+        "aria": 20,
+        "label": 20,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 压缩 计入 0 / 50 点",
+        "position": 312,
+        "travel": 192,
+        "probe": [
+          171,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-zero.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-decimal",
+      "operation": "保留 12.35 输入精度",
+      "expected": {
+        "raw": 26.175,
+        "parts": [
+          100,
+          12.35,
+          0
+        ],
+        "status": "waiting",
+        "field": "12.35"
+      },
+      "actual": {
+        "raw": 26.175,
+        "aria": 26.175,
+        "label": 26.18,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          12.35,
+          0
+        ],
+        "field": "12.35",
+        "error": "",
+        "selected": "当前 · 压缩 计入 6.175 / 50 点",
+        "position": 371.2799987792969,
+        "travel": 251.27999999999997,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-decimal.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-scan",
+      "operation": "重放到 540 ms",
+      "expected": {
+        "raw": 6,
+        "parts": [
+          30,
+          0,
+          0
+        ],
+        "status": "running",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 6,
+        "aria": 6,
+        "label": 6,
+        "status": "running",
+        "text": "校验 · 进行中",
+        "parts": [
+          30,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 校验 计入 6 / 20 点",
+        "position": 177.60000610351562,
+        "travel": 57.599999999999994,
+        "probe": [
+          101,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": true,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-scan.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-scanLast",
+      "operation": "校验末次回执前 1 ms",
+      "expected": {
+        "raw": 18,
+        "parts": [
+          90,
+          0,
+          0
+        ],
+        "status": "running",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 18,
+        "aria": 18,
+        "label": 18,
+        "status": "running",
+        "text": "校验 · 进行中",
+        "parts": [
+          90,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 校验 计入 18 / 20 点",
+        "position": 292.79998779296875,
+        "travel": 172.8,
+        "probe": [
+          161,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": true,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 6
+      },
+      "pass": "是",
+      "screenshot": "phone-scanLast.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-zip",
+      "operation": "校验完成",
+      "expected": {
+        "raw": 20,
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "status": "running",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 20,
+        "aria": 20,
+        "label": 20,
+        "status": "running",
+        "text": "压缩 · 进行中",
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 压缩 计入 0 / 50 点",
+        "position": 312,
+        "travel": 192,
+        "probe": [
+          171,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-zip.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-pause",
+      "operation": "暂停 20 秒",
+      "expected": {
+        "raw": 20,
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "status": "paused",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 20,
+        "aria": 20,
+        "label": 20,
+        "status": "paused",
+        "text": "压缩 · 已暂停",
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 压缩 计入 0 / 50 点",
+        "position": 312,
+        "travel": 192,
+        "probe": [
+          171,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-pause.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-resume",
+      "operation": "恢复后 154 ms",
+      "expected": {
+        "raw": 20,
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "status": "running",
+        "field": "0"
+      },
+      "actual": {
+        "raw": 20,
+        "aria": 20,
+        "label": 20,
+        "status": "running",
+        "text": "压缩 · 进行中",
+        "parts": [
+          100,
+          0,
+          0
+        ],
+        "field": "0",
+        "error": "",
+        "selected": "当前 · 压缩 计入 0 / 50 点",
+        "position": 312,
+        "travel": 192,
+        "probe": [
+          171,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-resume.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-next",
+      "operation": "恢复后 155 ms",
+      "expected": {
+        "raw": 22,
+        "parts": [
+          100,
+          4,
+          0
+        ],
+        "status": "running",
+        "field": "4"
+      },
+      "actual": {
+        "raw": 22,
+        "aria": 22,
+        "label": 22,
+        "status": "running",
+        "text": "压缩 · 进行中",
+        "parts": [
+          100,
+          4,
+          0
+        ],
+        "field": "4",
+        "error": "",
+        "selected": "当前 · 压缩 计入 2 / 50 点",
+        "position": 331.20001220703125,
+        "travel": 211.2,
+        "probe": [
+          181,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-next.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-step",
+      "operation": "单步后暂停",
+      "expected": {
+        "raw": 24,
+        "parts": [
+          100,
+          8,
+          0
+        ],
+        "status": "paused",
+        "field": "8"
+      },
+      "actual": {
+        "raw": 24,
+        "aria": 24,
+        "label": 24,
+        "status": "paused",
+        "text": "压缩 · 已暂停",
+        "parts": [
+          100,
+          8,
+          0
+        ],
+        "field": "8",
+        "error": "",
+        "selected": "当前 · 压缩 计入 4 / 50 点",
+        "position": 350.3999938964844,
+        "travel": 230.39999999999998,
+        "probe": [
+          191,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-step.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-fail",
+      "operation": "距离回执 1 ms 时中断",
+      "expected": {
+        "raw": 24,
+        "parts": [
+          100,
+          8,
+          0
+        ],
+        "status": "error",
+        "field": "8"
+      },
+      "actual": {
+        "raw": 24,
+        "aria": 24,
+        "label": 24,
+        "status": "error",
+        "text": "压缩 · 中断，请重试",
+        "parts": [
+          100,
+          8,
+          0
+        ],
+        "field": "8",
+        "error": "",
+        "selected": "当前 · 压缩 计入 4 / 50 点",
+        "position": 350.3999938964844,
+        "travel": 230.39999999999998,
+        "probe": [
+          191,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-fail.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-retry",
+      "operation": "重试一个完整间隔",
+      "expected": {
+        "raw": 26,
+        "parts": [
+          100,
+          12,
+          0
+        ],
+        "status": "running",
+        "field": "12"
+      },
+      "actual": {
+        "raw": 26,
+        "aria": 26,
+        "label": 26,
+        "status": "running",
+        "text": "压缩 · 进行中",
+        "parts": [
+          100,
+          12,
+          0
+        ],
+        "field": "12",
+        "error": "",
+        "selected": "当前 · 压缩 计入 6 / 50 点",
+        "position": 369.6000061035156,
+        "travel": 249.60000000000002,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-retry.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-forward",
+      "operation": "快速改值 24→12.35→80",
+      "expected": {
+        "raw": 60,
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "status": "waiting",
+        "field": "80"
+      },
+      "actual": {
+        "raw": 60,
+        "aria": 60,
+        "label": 60,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          80,
+          0
+        ],
+        "field": "80",
+        "error": "",
+        "selected": "当前 · 压缩 计入 40 / 50 点",
+        "position": 696,
+        "travel": 576,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-forward.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-reverse",
+      "operation": "快速改值 80→12.35→24",
+      "expected": {
+        "raw": 32,
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "status": "waiting",
+        "field": "24"
+      },
+      "actual": {
+        "raw": 32,
+        "aria": 32,
+        "label": 32,
+        "status": "waiting",
+        "text": "压缩 · 等待启动",
+        "parts": [
+          100,
+          24,
+          0
+        ],
+        "field": "24",
+        "error": "",
+        "selected": "当前 · 压缩 计入 12 / 50 点",
+        "position": 427.20001220703125,
+        "travel": 307.2,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": true,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-reverse.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-upload",
+      "operation": "仅压缩满值",
+      "expected": {
+        "raw": 70,
+        "parts": [
+          100,
+          100,
+          0
+        ],
+        "status": "waiting",
+        "field": "100"
+      },
+      "actual": {
+        "raw": 70,
+        "aria": 70,
+        "label": 70,
+        "status": "waiting",
+        "text": "上传 · 等待启动",
+        "parts": [
+          100,
+          100,
+          0
+        ],
+        "field": "100",
+        "error": "",
+        "selected": "当前 · 上传 计入 0 / 30 点",
+        "position": 792,
+        "travel": 672,
+        "probe": [
+          192,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": false,
+        "scanner": false,
+        "uplink": true,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-upload.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-almost",
+      "operation": "重放 12299 ms",
+      "expected": {
+        "raw": 98.5,
+        "parts": [
+          100,
+          100,
+          95
+        ],
+        "status": "running",
+        "field": "100"
+      },
+      "actual": {
+        "raw": 98.5,
+        "aria": 98.5,
+        "label": 98.5,
+        "status": "running",
+        "text": "上传 · 进行中",
+        "parts": [
+          100,
+          100,
+          95
+        ],
+        "field": "100",
+        "error": "",
+        "selected": "当前 · 上传 计入 28.5 / 30 点",
+        "position": 1065.5999755859375,
+        "travel": 945.5999999999999,
+        "probe": [
+          306,
+          284
+        ],
+        "seal": false,
+        "open": true,
+        "head": false,
+        "scanner": false,
+        "uplink": true,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-almost.png",
+      "log": "session.json"
+    },
+    {
+      "id": "phone-done",
+      "operation": "满值封箱，等候 25 秒",
+      "expected": {
+        "raw": 100,
+        "parts": [
+          100,
+          100,
+          100
+        ],
+        "status": "done",
+        "field": "100"
+      },
+      "actual": {
+        "raw": 100,
+        "aria": 100,
+        "label": 100,
+        "status": "done",
+        "text": "已封箱 · 任务完成",
+        "parts": [
+          100,
+          100,
+          100
+        ],
+        "field": "100",
+        "error": "",
+        "selected": "当前 · 上传 计入 30 / 30 点",
+        "position": 1080,
+        "travel": 960,
+        "probe": [
+          313,
+          284
+        ],
+        "seal": true,
+        "open": false,
+        "head": false,
+        "scanner": false,
+        "uplink": false,
+        "overflow": false,
+        "overlap": false,
+        "animations": 0,
+        "match": 9
+      },
+      "pass": "是",
+      "screenshot": "phone-done.png",
+      "log": "session.json"
+    }
+  ],
+  "faults": []
+}
